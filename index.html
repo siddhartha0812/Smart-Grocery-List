@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Smart Grocery List</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<div class="bg"></div>
+
+<main class="app">
+
+  <header class="glass header">
+    <h1>🛒 Smart Grocery List</h1>
+    <p>Smart • Fast • Modern</p>
+  </header>
+
+  <!-- Add -->
+  <section class="glass card">
+    <h2>Add Item</h2>
+
+    <div class="row">
+      <input id="name" placeholder="Rice">
+      <input id="qty" type="number" placeholder="2">
+      <select id="unit">
+        <option>kg</option>
+        <option>g</option>
+        <option>l</option>
+        <option>pcs</option>
+      </select>
+      <input id="price" type="number" placeholder="₹ price">
+    </div>
+
+    <button onclick="addItem()" class="btn">➕ Add</button>
+  </section>
+
+  <!-- Search -->
+  <section class="glass card">
+    <input id="search" placeholder="🔍 Search item..." oninput="render()">
+  </section>
+
+  <!-- List -->
+  <section class="glass card">
+    <h2>List</h2>
+    <div id="list"></div>
+  </section>
+
+  <!-- Stats -->
+  <section class="glass card stats">
+    <p id="count"></p>
+    <p id="total"></p>
+  </section>
+
+  <button onclick="clearAll()" class="btn danger">Clear All</button>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
